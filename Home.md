@@ -1,6 +1,6 @@
 # Welcome to the CarpioPlus wiki!
 
-## Introduction
+## Math equations
 The ratio of the momentum to the velocity is
 the relativistic mass, m.
 
@@ -23,4 +23,11 @@ and the kinetic energy.
 [f3]: http://chart.apis.google.com/chart?cht=tx&chl=E=mc^2
 [f4]: http://chart.apis.google.com/chart?cht=tx&chl=m_0c^2
 
-## Features
+## Tables
+The table can be found in following 
+/***
+| __Animals__ | __Sports__ | __Fruits__ |
+|-------------|------------|------------|
+| Cat         | Soccer     | Apple      |
+| Dog         | Basketball | Orange     |
+***/
