@@ -25,9 +25,29 @@ and the kinetic energy.
 
 ## Tables
 The table can be found in following 
-/***
+
 | __Animals__ | __Sports__ | __Fruits__ |
 |-------------|------------|------------|
 | Cat         | Soccer     | Apple      |
 | Dog         | Basketball | Orange     |
-***/
+
+You can align text to the left, right, or center of a column by including colons : to the left, right, or on both sides of the hyphens within the header row.
+
+| Left-aligned | Center-aligned | Right-aligned |
+| :---         |     :---:      |          ---: |
+| git status   | git status     | git status    |
+| git diff     | git diff       | git diff      |
+
+## Coding
+This is ruby code, Take me to [pookie](#pookie)
+
+```ruby
+require 'redcarpet'
+markdown = Redcarpet.new("Hello World!")
+puts markdown.to_html
+```
+## Align
+
+Click <a name="pookie">here</a> to pookie
+
+<span style="color:red; font-family:Georgia; font-size:2em;">The goal of the Women’s Enterprise Action.</span>
