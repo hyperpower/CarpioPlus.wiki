@@ -39,7 +39,7 @@ You can align text to the left, right, or center of a column by including colons
 | git diff     | git diff       | git diff      |
 
 ## Coding
-This is ruby code, Take me to [pookie](#pookie)
+This is ruby code, Take me to [tables](#tables)
 
 ```ruby
 require 'redcarpet'
