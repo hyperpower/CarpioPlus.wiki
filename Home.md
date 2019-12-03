@@ -4,12 +4,23 @@
 The ratio of the momentum to the velocity is
 the relativistic mass, m.
 
-![f1]
+text &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  </pre> ![f1]
+
 
 And the relativistic mass and the relativistic
 kinetic energy are related by the formula:
 
 ![f2]
+
+
+<p align="right">
+  <b>Some Links:</b><br>
+  <a href="#">Link 1</a> |
+  <a href="#">Link 2</a> |
+  <a href="#">Link 3</a>
+  <br><br>
+  <img src="http://s.4cdn.org/image/title/105.gif">
+</p>
 
 Einstein wanted to omit the unnatural second term
 on the right-hand side, whose only purpose is
